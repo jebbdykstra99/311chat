@@ -45,7 +45,9 @@
       "#c4860c",
       "#3d5a73",
       "#1a3a55"
-    ]
+    ],
+    "accentLight": "#925200",
+    "accentDark": "#e8a317"
   },
   "nests": [
     {
