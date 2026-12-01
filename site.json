@@ -47,7 +47,9 @@
       "#1a3a55"
     ],
     "accentLight": "#925200",
-    "accentDark": "#e8a317"
+    "accentDark": "#e8a317",
+    "accentFill": "#e8a317",
+    "accentOn": "#0f1419"
   },
   "nests": [
     {
