@@ -528,5 +528,72 @@
     "bioDefault": "Unofficial helper, not a substitute for 911.",
     "profileEmpty": "No posts yet. Official 311 is the handoff at the top of Home. Sign in to talk with neighbors."
   },
-  "accountsOpen": true
+  "accountsOpen": true,
+  "heroImages": {
+    "interval": 7000,
+    "backsplash": "#0f2744",
+    "scrim": "linear-gradient(180deg, rgba(15,39,68,.06) 0%, rgba(15,39,68,.04) 45%, rgba(15,39,68,.16) 75%, rgba(10,27,47,.34) 100%)",
+    "items": [
+      {
+        "id": "cv01",
+        "src": "/assets/hero/cv01-crosswalk-1200.webp",
+        "srcSm": "/assets/hero/cv01-crosswalk-600.webp",
+        "fallback": "/assets/hero/cv01-crosswalk-1200.jpg",
+        "w": 1200,
+        "h": 800,
+        "focal": "50% 55%",
+        "alt": "A striped crosswalk on a city street in Stamford, Connecticut, with pedestrians crossing and brick and glass buildings under a bright sky.",
+        "credit": "WikileaksIntern",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024.04_Stamford-016.jpg",
+        "modified": "cropped"
+      },
+      {
+        "id": "cv02",
+        "src": "/assets/hero/cv02-pulitzer-fountain-1200.webp",
+        "srcSm": "/assets/hero/cv02-pulitzer-fountain-600.webp",
+        "fallback": "/assets/hero/cv02-pulitzer-fountain-1200.jpg",
+        "w": 1200,
+        "h": 800,
+        "focal": "50% 50%",
+        "alt": "Pulitzer Fountain in Grand Army Plaza, New York City, ringed by shade trees and benches.",
+        "credit": "ajay_suresh",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pulitzer_Fountain_-_Grand_Army_Plaza_%2851395762548%29.jpg",
+        "modified": "cropped"
+      },
+      {
+        "id": "cv03",
+        "src": "/assets/hero/cv03-street-sweeper-1200.webp",
+        "srcSm": "/assets/hero/cv03-street-sweeper-600.webp",
+        "fallback": "/assets/hero/cv03-street-sweeper-1200.jpg",
+        "w": 1200,
+        "h": 800,
+        "focal": "50% 55%",
+        "alt": "A bright yellow city street sweeper parked on a Los Angeles street.",
+        "credit": "Eric Polk",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:LADPW_street_sweeper.jpg",
+        "modified": "cropped"
+      },
+      {
+        "id": "cv04",
+        "src": "/assets/hero/cv04-road-crew-1200.webp",
+        "srcSm": "/assets/hero/cv04-road-crew-600.webp",
+        "fallback": "/assets/hero/cv04-road-crew-1200.jpg",
+        "w": 1200,
+        "h": 800,
+        "focal": "45% 50%",
+        "alt": "A public works crew in high visibility vests repairing a road with hot asphalt on a sunny day.",
+        "credit": "Oregon Department of Transportation",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Truck_pours_out_hot_mix_for_pothole_repair_%2852892579530%29.jpg",
+        "modified": "cropped"
+      }
+    ]
+  }
 }
